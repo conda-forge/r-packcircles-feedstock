@@ -3,7 +3,7 @@
 
 package:
   name: r-packcircles
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cdc05becce2973b23da7be9684df5d23f4aa5a664f2d724d3379bcaf779de39f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
